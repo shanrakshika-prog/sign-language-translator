@@ -30,7 +30,8 @@ export function CameraView({ gestures }: CameraViewProps) {
   const lastBinaryRef = useRef('');
   const stableStartRef = useRef(0);
   const lastSpokenRef = useRef('');
-  const STABILITY_THRESHOLD = 1000;
+  const STABILITY_THRESHOLD = 400
+  ;
   const gestureValidatorRef = useRef(new GestureValidator());
   const frameCountRef = useRef(0);
   const fpsTimerRef = useRef(0);
